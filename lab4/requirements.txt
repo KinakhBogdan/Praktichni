@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+colorama
+pyfiglet
+emoji
+faker
+qrcode[pil]
+tabulate
+humanize
