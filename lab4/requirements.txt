@@ -1,22 +1,10 @@
-Лабораторна робота 4 - версії бібліотек
-
-Python: 3.12.3
-
-Встановлені бібліотеки (10):
-numpy        2.5.4
-pandas       3.0.6
-matplotlib   3.11.2
-colorama     0.4.6
-tabulate     0.10.0
-pyfiglet     <версія з pip freeze>
-emoji        <версія з pip freeze>
-faker        <версія з pip freeze>
-qrcode       <версія з pip freeze>
-humanize     <версія з pip freeze>
-
-Вбудовані бібліотеки (5) - окремих версій не мають, їх версія = версія Python (3.12.3):
-random
-math
-datetime
-json
-os
+requests
+numpy
+pandas
+colorama
+emoji
+pyfiglet
+humanize
+Faker
+tabulate
+cowsay

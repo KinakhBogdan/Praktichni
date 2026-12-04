@@ -1,37 +1,38 @@
-from functions.f01_numpy_stats import numpy_stats
-from functions.f02_pandas_table import pandas_table
-from functions.f03_matplotlib_plot import matplotlib_plot
-from functions.f04_colorama_print import colorama_print
-from functions.f05_pyfiglet_banner import pyfiglet_banner
-from functions.f06_emoji_text import emoji_text
-from functions.f07_faker_person import faker_person
-from functions.f08_qrcode_make import qrcode_make
-from functions.f09_tabulate_table import tabulate_table
-from functions.f10_humanize_size import humanize_size
-from functions.f11_random_pick import random_pick
-from functions.f12_math_circle import math_circle
-from functions.f13_datetime_now import datetime_now
-from functions.f14_json_save import json_save
-from functions.f15_os_listdir import os_listdir
-
+from func_math import use_math
+from func_random import use_random
+from func_datetime import use_datetime
+from func_os import use_os
+from func_json import use_json
+from func_requests import use_requests
+from func_numpy import use_numpy
+from func_pandas import use_pandas
+from func_colorama import use_colorama
+from func_emoji import use_emoji
+from func_pyfiglet import use_pyfiglet
+from func_humanize import use_humanize
+from func_faker import use_faker
+from func_tabulate import use_tabulate
+from func_cowsay import use_cowsay
 
 def main():
-    pyfiglet_banner("Lab 4")
-    colorama_print("Старт програми")
-    print(numpy_stats())
-    print(pandas_table())
-    print(matplotlib_plot())
-    print(emoji_text())
-    print(faker_person())
-    print(qrcode_make())
-    print(tabulate_table())
-    print(humanize_size(123456789))
-    print(random_pick())
-    print(math_circle(5))
-    print(datetime_now())
-    print(json_save())
-    print(os_listdir())
+    print("=== Вбудовані бібліотеки (5) ===")
+    use_math()
+    use_random()
+    use_datetime()
+    use_os()
+    use_json()
 
+    print("\n=== Зовнішні бібліотеки (10) ===")
+    use_requests()
+    use_numpy()
+    use_pandas()
+    use_colorama()
+    use_emoji()
+    use_pyfiglet()
+    use_humanize()
+    use_faker()
+    use_tabulate()
+    use_cowsay()
 
 if __name__ == "__main__":
     main()
